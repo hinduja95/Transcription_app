@@ -1,0 +1,37 @@
+# Environment variables
+.env
+
+# Python internal files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Streamlit internal
+.streamlit/
+
+# Local data/logs
+downloads/
+inputs/
+translate_output/
+logs/
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
